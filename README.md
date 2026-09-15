@@ -1,7 +1,7 @@
 # Hi, I'm Roberto Carlos 👋
 ### Data & AI Engineering Student | ETL · Big Data · DB Security
 
-I'm a Data Engineering and Artificial Intelligence student at Universidad Politécnica de Querétaro (5th quarter), holding a TSU in Data Science. I build end-to-end data solutions — from secure ETL pipelines to real-time ML deployment.
+I'm a Data Engineering and Artificial Intelligence student at Universidad Politécnica de Querétaro (Seventh-term student), holding a TSU in Data Science. I build end-to-end data solutions — from secure ETL pipelines to real-time ML deployment.
 
 ---
 
